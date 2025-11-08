@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Income Tax Calculator</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js"></script>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <h1 class="text-2xl font-bold text-blue-800">Tax Calculator</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Withholding</a></li>
+      <li><a href="payable.html">Payable</a></li>
+      <li><a href="income.html" class="active">Income</a></li>
+      <li><a href="sscl.html">SSCL</a></li>
+      <li><a href="leasing.html">Leasing</a></li>
+    </ul>
+  </nav>
+  <!-- Main Section -->
+  <main class="main-section">
+    <h2 class="heading">Income Tax Calculator</h2>
+    <div class="card">
+      <label>Enter Total Income (Rs):</label>
+      <input type="number" id="income-total" placeholder="Enter total income" />
+
+      <label>Enter Tax Rate (%):</label>
+      <input type="number" id="income-tax" placeholder="Enter tax rate" />
+
+      <div class="btn-group">
+        <button onclick="calculateIncome()">Calculate</button>
+        <button onclick="resetIncome()">Reset</button>
+      </div>
+
+      <p id="income-result"></p>
+    </div>
+  </main>
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Web-Based Tax Calculator. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
